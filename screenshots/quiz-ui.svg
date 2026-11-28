@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#171044"/><stop offset="1" stop-color="#6541c8"/></linearGradient>
+  <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#eeeaff"/></linearGradient>
+</defs>
+<rect width="1200" height="760" rx="28" fill="#f2efff"/>
+<rect x="24" y="24" width="1152" height="130" rx="22" fill="url(#bg)"/>
+<text x="65" y="85" fill="#fff" font-family="Arial,sans-serif" font-size="42" font-weight="700">ONLINE QUIZ APPLICATION</text>
+<text x="68" y="122" fill="#d9ccff" font-family="Arial,sans-serif" font-size="22">C++ • Test your knowledge • Learn every day</text>
+<rect x="24" y="180" width="760" height="540" rx="22" fill="url(#panel)" stroke="#c8b8ff" stroke-width="3"/>
+<rect x="48" y="205" width="712" height="72" rx="14" fill="#24165e"/>
+<text x="78" y="251" fill="#fff" font-family="Arial,sans-serif" font-size="28" font-weight="700">Welcome, Player!</text>
+<text x="70" y="330" fill="#21164f" font-family="Arial,sans-serif" font-size="23" font-weight="700">Choose a quiz category</text>
+<g font-family="Arial,sans-serif" font-size="21" font-weight="600">
+<rect x="68" y="355" width="660" height="62" rx="14" fill="#e7ddff" stroke="#9b7cf2" stroke-width="2"/><text x="100" y="394" fill="#24165e">1. C++ Programming</text>
+<rect x="68" y="435" width="660" height="62" rx="14" fill="#e7ddff" stroke="#9b7cf2" stroke-width="2"/><text x="100" y="474" fill="#24165e">2. General Knowledge</text>
+<rect x="68" y="515" width="660" height="62" rx="14" fill="#e7ddff" stroke="#9b7cf2" stroke-width="2"/><text x="100" y="554" fill="#24165e">3. Science</text>
+</g>
+<rect x="68" y="620" width="250" height="58" rx="18" fill="#4d2ba8"/><text x="193" y="657" fill="#fff" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="700">START QUIZ</text>
+<rect x="810" y="180" width="366" height="255" rx="22" fill="url(#panel)" stroke="#c8b8ff" stroke-width="3"/>
+<text x="842" y="230" fill="#24165e" font-family="Arial,sans-serif" font-size="25" font-weight="700">Quiz Rules</text>
+<g fill="#30205f" font-family="Arial,sans-serif" font-size="18">
+<text x="842" y="278">• 5 questions per category</text><text x="842" y="319">• 1 mark for each correct answer</text><text x="842" y="360">• Instant answer feedback</text><text x="842" y="401">• View score at the end</text>
+</g>
+<rect x="810" y="460" width="366" height="260" rx="22" fill="url(#panel)" stroke="#c8b8ff" stroke-width="3"/>
+<text x="842" y="510" fill="#24165e" font-family="Arial,sans-serif" font-size="25" font-weight="700">Your Result</text>
+<text x="842" y="572" fill="#24165e" font-family="Arial,sans-serif" font-size="20">Score</text>
+<rect x="842" y="590" width="300" height="22" rx="11" fill="#ded5f7"/>
+<rect x="842" y="590" width="240" height="22" rx="11" fill="#6845d1"/>
+<text x="842" y="652" fill="#24865c" font-family="Arial,sans-serif" font-size="22" font-weight="700">80% • Great work!</text>
+<text x="600" y="744" fill="#6d5a9e" text-anchor="middle" font-family="Arial,sans-serif" font-size="14">UI design concept • Actual application is currently console-based</text>
+</svg>
